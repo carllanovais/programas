@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="cliente_compra_corrigido"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 10:55:24 "/>
+        <attribute name="created" value="REVMTDtERVNLVE9QLUdVUURGVFY7MjAyNS0wOC0yNjsiMTA6NDA6MzcgIjsyNjEy"/>
+        <attribute name="edited" value="REVMTDtERVNLVE9QLUdVUURGVFY7MjAyNS0wOC0yNjsiMTA6NTU6MjQgIjsyOzI3MjM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome" type="String" array="False" size=""/>
+            <output expression="&quot;Digite o nome do cliente: &quot;" newline="True"/>
+            <input variable="nome"/>
+            <declare name="tipoCliente" type="String" array="False" size=""/>
+            <output expression="&quot;O cliente &#233; Comum ou VIP? &quot;" newline="True"/>
+            <input variable="tipoCliente"/>
+            <declare name="valorCompra" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite o valor da compra (em R$): &quot;" newline="True"/>
+            <input variable="valorCompra"/>
+            <declare name="valorFinal" type="Real" array="False" size=""/>
+            <if expression="tipoCliente = &quot;VIP&quot; or tipoCliente = &quot;vip&quot;">
+                <then>
+                    <assign variable="valorFinal" expression="valorCompra - (valorCompra * 0.10)"/>
+                </then>
+                <else>
+                    <assign variable="valorFinal" expression="valorCompra"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

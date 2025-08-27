@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="clienteidosodesconto"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 11:37:19 "/>
+        <attribute name="created" value="REVMTDtERVNLVE9QLUdVUURGVFY7MjAyNS0wOC0yNjsiMTE6MDg6NTIgIjsyNjE0"/>
+        <attribute name="edited" value="REVMTDtERVNLVE9QLUdVUURGVFY7MjAyNS0wOC0yNjsiMTE6Mzc6MTkgIjsxOzI3Mjc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome" type="String" array="False" size=""/>
+            <output expression="&quot;Digite o nome do cliente: &quot;" newline="True"/>
+            <input variable="nome"/>
+            <declare name="idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite a idade do cliente: &quot;" newline="True"/>
+            <input variable="idade"/>
+            <declare name="valorCompra" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite o valor da compra (em R$): &quot;" newline="True"/>
+            <input variable="valorCompra"/>
+            <declare name="valorFinal" type="Real" array="False" size=""/>
+            <if expression="(idade &gt;= 65) and (valorCompra &gt;= 1000)">
+                <then>
+                    <assign variable="valorFinal" expression="valorCompra - (valorCompra * 0.10)"/>
+                </then>
+                <else>
+                    <assign variable="valorFinal" expression="valorCompra"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
